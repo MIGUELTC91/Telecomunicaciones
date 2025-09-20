@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 📌 Proyecto: Panel de Administración — Telecomunicaciones
 📖 Descripción
 
@@ -67,3 +68,7 @@ Dashboard con gráficos estadísticos.
 👨‍💻 Autor
 
 Desarrollado por Miguel T.C.
+=======
+# Telecomunicaciones
+proyecto # 1 james 
+>>>>>>> 7d740d4dc9a765bc5fa69a9272f3f67bb8579c72
